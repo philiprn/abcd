@@ -2,7 +2,7 @@
 
 This repository accompanies the paper:
 
-*Predictor discovery for mental health at adolescence in epidemiological cohort data using tree-based models and SHAP*
+*Predictor discovery in epidemiological cohort data using tree-based models and SHAP: a practical application to the Amsterdam Born Children and their Development study*
 
 Philip Rutten, Susanne de Rooij, Mark van de Wiel
 
